@@ -1,7 +1,17 @@
 # ALX Backend Storage
 
-![Repo size](https://img.shields.io/github/repo-size/lordwill1/alx-backend-storage)
-![Pep8 style](https://img.shields.io/badge/PEP8-style%20guide-red?style=round-square)
-![Latest commit](https://img.shields.io/github/last-commit/lordwill1/alx-backend-storage/master?style=round-square)
+Database and caching projects from the ALX Backend Software Engineering program covering advanced MySQL, MongoDB/NoSQL, and Redis in Python.
 
-This repo contains projects for learning backend development data storage concepts.
+## Structure
+
+- `0x00-MySQL_Advanced/`
+- `0x01-NoSQL/`
+- `0x02-redis_basic/`
+
+## Stack
+
+Python, MySQL, MongoDB, Redis
+
+---
+
+Maintained by [Abdelrahman Bahaa](https://github.com/sweetpotatoX) · [Portfolio](https://abdelrahmanbahaa.me) · [LinkedIn](https://www.linkedin.com/in/abdelrahman-bhaa)
